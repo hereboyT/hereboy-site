@@ -14,7 +14,7 @@
   "PRIVACY_EMAIL": "privacy@hereboy.co.za",
   "WEBSITE_URL": "https://hereboy.co.za",
   "ADMOB_PUBLISHER_ID": "pub-7193864828485199",
-  "EFFECTIVE_DATE": "26 December 2026",
+  "EFFECTIVE_DATE": "29 December 2026",
   "COPYRIGHT_YEAR": "2026",
   "MIN_AGE": "13",
   "_MIN_AGE_NOTE": "Store age floor. 13: no paid random items ship (crates are free rewards only, guarded by test_no_paid_crates). Keep in step with the Play target audience, the Apple age-rating override and Catalog.AD_MAX_CONTENT_RATING.",
