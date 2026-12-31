@@ -1,0 +1,5 @@
+{
+  "_README": "Only what differs from the company facts in gameone/config.json, which build.py reads first. Values here win.",
+  "GAME_NAME": "Piingpong",
+  "EFFECTIVE_DATE": "31 December 2026"
+}

@@ -13,6 +13,8 @@ It is a static site. Everything that gets published is in `docs/`, and the studi
 | `docs/CNAME` | Custom domain for GitHub Pages |
 | `docs/gameone/` | Space Odyssey legal and support pages, copied from `gameone/dist/`; do not edit here |
 | `gameone/` | Source for those pages |
+| `docs/piingpong/` | Piingpong pages, copied from `piingpong/dist/`; do not edit here |
+| `piingpong/` | Source for those pages |
 | `HOSTING.md` | How to put the site live on the domain |
 
 ## Preview locally
@@ -25,7 +27,7 @@ Then open http://localhost:8000.
 
 ## When a game launches
 
-In `docs/index.html` (and `gameone/src/index.html` for Space Odyssey), replace the "Coming soon" boxes in that game's `.stores` list with links to its store pages. Add a privacy policy for each game before submitting it, as both stores ask for one.
+In `docs/index.html` (and `gameone/src/index.html` for Space Odyssey, `piingpong/src/index.html` for Piingpong), replace the "Coming soon" boxes in that game's `.stores` list with links to its store pages. Add a privacy policy for each game before submitting it, as both stores ask for one.
 
 ## Space Odyssey pages
 
@@ -40,6 +42,16 @@ The odds page is generated from the game's code, so keep the game repo (`hereboy
 5. If a page was added, list it in `docs/sitemap.xml`. Then push to `main`.
 
 Rebuild and republish whenever the game's odds, data use or purchases change.
+
+## Piingpong pages
+
+`piingpong/` builds the game's landing, privacy, support and licence pages for `https://hereboy.co.za/piingpong/`. The game's Settings and its App Store forms link to these addresses, so never move them. Company facts come from `gameone/config.json`; `piingpong/config.json` holds only the game's name and `EFFECTIVE_DATE`. The company and PAIA pages are the ones in `docs/gameone/`.
+
+1. Edit `piingpong/src/`, and update `EFFECTIVE_DATE` when the policy changes. The policy must keep agreeing with the game and with `docs/launch/STORE_FORMS.md` in its repo.
+2. Run `python3 piingpong/build.py --check`, which also checks the links.
+3. Replace `docs/piingpong/` with the contents of `piingpong/dist/`. Then push to `main`.
+
+When the game moves to another version of Godot, write its notices again with the command at the top of `piingpong/notices/dump_godot.gd`, and check `piingpong/notices/extra.json` against the libraries in that version's iOS export template.
 
 ## Credits
 
