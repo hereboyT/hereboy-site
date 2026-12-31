@@ -15,6 +15,7 @@ It is a static site. Everything that gets published is in `docs/`, and the studi
 | `gameone/` | Source for those pages |
 | `docs/piingpong/` | Piingpong pages, copied from `piingpong/dist/`; do not edit here |
 | `piingpong/` | Source for those pages |
+| `docs/tabletoptanks/` | Tabletop Tanks pages, copied from `docs/launch/site/` in the game repo (`hereboyT/tabletop-tanks`); edit them there |
 | `HOSTING.md` | How to put the site live on the domain |
 
 ## Preview locally
